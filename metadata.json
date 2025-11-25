@@ -1,0 +1,5 @@
+{
+  "name": "WeChat AI Reply",
+  "description": "Smart AI assistant that analyzes chat screenshots to generate high-EQ replies instantly.",
+  "requestFramePermissions": []
+}
